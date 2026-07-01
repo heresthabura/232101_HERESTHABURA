@@ -7,7 +7,7 @@ Aplikasi Catatan Keuangan Pribadi - Tugas Akhir PMLP
 ### Backend
 - **Framework**: Laravel 10
 - **Authentication**: JWT Auth (tymon/jwt-auth)
-- **Database**: SQLite
+- **Database**: MySql
 - **API**: RESTful API
 
 ### Frontend
